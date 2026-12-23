@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Eru Matador">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+    .n path { stroke-dasharray: 1 1.1; animation: draw 1.1s cubic-bezier(.6,0,.2,1) both }
+    .n path:nth-child(1) { animation-delay: 0.00s }
+    .n path:nth-child(2) { animation-delay: 0.13s }
+    .n path:nth-child(3) { animation-delay: 0.26s }
+    .n path:nth-child(4) { animation-delay: 0.39s }
+    .n path:nth-child(5) { animation-delay: 0.52s }
+    .n path:nth-child(6) { animation-delay: 0.65s }
+    .n path:nth-child(7) { animation-delay: 0.78s }
+    .n path:nth-child(8) { animation-delay: 0.91s }
+    .n path:nth-child(9) { animation-delay: 1.04s }
+    .n path:nth-child(10) { animation-delay: 1.17s }
+    .w { animation: drift 16s linear infinite }
+    .f { animation: show 1.6s 1.4s ease-out both }
+    }
+    @keyframes draw { from { stroke-dashoffset: 1.05 } to { stroke-dashoffset: 0 } }
+    @keyframes drift { to { transform: translateX(160px) } }
+    @keyframes show { from { opacity: 0 } }
+  </style>
+  <defs><linearGradient id="g"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".25" stop-color="#fff"/><stop offset=".75" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="m" maskUnits="userSpaceOnUse" x="0" y="120" width="640" height="40"><path fill="url(#g)" d="M0 120h640v40H0z"/></mask></defs>
+  <g class="n" stroke="#6b3fc4" stroke-width="5">
+    <path pathLength="1" d="M74 24H36V96H74M36 59H68"/>
+    <path pathLength="1" d="M91 50V96M91 72c0-14 8-22 20-22"/>
+    <path pathLength="1" d="M128 50v26a20 20 0 0 0 40 0v-26M168 76V96"/>
+    <path pathLength="1" d="M208 96V24L239 74L270 24V96"/>
+    <path pathLength="1" d="M333 73a23 23 0 1 0-46 0a23 23 0 1 0 46 0M333 50V96"/>
+    <path pathLength="1" d="M362 32V82a14 14 0 0 0 14 14M350 50H377"/>
+    <path pathLength="1" d="M441 73a23 23 0 1 0-46 0a23 23 0 1 0 46 0M441 50V96"/>
+    <path pathLength="1" d="M504 73a23 23 0 1 0-46 0a23 23 0 1 0 46 0M504 24V96"/>
+    <path pathLength="1" d="M567 73a23 23 0 1 0-46 0a23 23 0 1 0 46 0"/>
+    <path pathLength="1" d="M584 50V96M584 72c0-14 8-22 20-22"/>
+  </g>
+  <g class="f"><g mask="url(#m)"><path class="w" stroke="#8f63e0" stroke-width="2" d="M-160 140q40-10 80 0t80 0q40-10 80 0t80 0q40-10 80 0t80 0q40-10 80 0t80 0q40-10 80 0t80 0"/></g></g>
+</svg>

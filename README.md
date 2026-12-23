@@ -1,35 +1,40 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:06b6d4&height=180&section=header&text=Eru%20Matador&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%C2%B7%20Barcelona&descAlignY=58&descSize=18" width="100%"/>
-
 <div align="center">
-
-<a href="https://github.com/matadoreru">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Hi!+I'm+Eru+%F0%9F%91%8B;Backend+with+Java+%2B+Spring+Boot+%E2%98%95;Real-time+web+apps+with+TypeScript+%E2%9A%A1;Multiplayer+games+to+play+with+friends+%F0%9F%8E%AE;Linux+user+%28Fedora+%2B+niri%29+%F0%9F%90%A7" alt="Typing SVG" />
-</a>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" alt="Eru Matador" width="640">
+  </picture>
+  <p>Developer in Barcelona</p>
 </div>
 
-### 👾 About me
+### About me
 
-- 📍 Based in Barcelona
-- 🎮 I love making different type of projects!
-- 🌏 Learning Japanese and Chinese
-- 🐧 Living on Linux: Fedora + niri, ricing my desktop more than I should...
+- Backend with Java + Spring Boot, real-time web apps with TypeScript
+- I love making different types of projects, like multiplayer games to play with friends
+- Learning Japanese and Chinese
+- Living on Linux: Arch + niri, ricing my desktop more than I should...
 
-### 🛠️ Tech stack
+### Tech stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,ts,js,nodejs,deno,postgres,docker&theme=dark" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=cs,unity,godot,python,linux,fedora,git,vscode&theme=dark" />
-</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+    <img src="assets/stack-light.svg" alt="Java, Spring, TypeScript, JavaScript, Node.js, Deno, PostgreSQL, Docker, C#, Unity, Godot, Python, Linux, Arch Linux, Git, VS Code" width="484">
+  </picture>
+</div>
 
-### 🚀 Featured projects
+### Featured projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Pokémon Universe**](https://github.com/matadoreru/PokemonUniverse) | Browser Pokémon minigames with private rooms: silhouettes, cries, auctions, drawing and social deduction | TypeScript |
-| [**Tabi**](https://github.com/matadoreru/tabi) | Plan your whole trip in one place: itinerary, map, bookings, budget and real-time collaboration (PWA) | Deno · PostgreSQL · Docker |
-| [**PomodoroAll**](https://github.com/matadoreru/PomodoroAll) | Collaborative Pomodoro with synced timers, chat and Spotify music | Node.js · Socket.io |
-| [**Raging Loop Text Tool**](https://github.com/matadoreru/RagingLoopESP) | Extracts, translates and repacks the text of the game *Raging Loop* for fan translations | Python |
+**[Pokémon Universe](https://github.com/matadoreru/PokemonUniverse)**<br>Browser Pokémon minigames with private rooms: silhouettes, cries, auctions, drawing and social deduction<br><sub>Java · TypeScript</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:7c3aed&height=100&section=footer" width="100%"/>
+**[Tabi](https://github.com/matadoreru/tabi)**<br>Plan your whole trip in one place: itinerary, map, bookings, budget and real-time collaboration (PWA)<br><sub>Deno · PostgreSQL · Docker</sub>
+
+**[PomodoroAll](https://github.com/matadoreru/PomodoroAll)**<br>Collaborative Pomodoro with synced timers, chat and Spotify music<br><sub>Node.js · Socket.io</sub>
+
+**[Raging Loop Text Tool](https://github.com/matadoreru/RagingLoopESP)**<br>Extracts, translates and repacks the text of the game *Raging Loop* for fan translations<br><sub>Python</sub>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+    <img src="assets/footer-light.svg" alt="" width="640">
+  </picture>
+</div>
