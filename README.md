@@ -12,7 +12,7 @@
 
 - 📍 Based in Barcelona
 - 🎮 I love making different type of projects!
-- 🌏 Learning Japanese (and also building my own tools for it)
+- 🌏 Learning Japanese and Chinese
 - 🐧 Living on Linux: Fedora + niri, ricing my desktop more than I should...
 
 ### 🛠️ Tech stack
