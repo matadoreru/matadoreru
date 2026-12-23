@@ -23,7 +23,7 @@
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/about-desktop-dark.svg">
-    <img src="assets/about-desktop-light.svg" alt="Living on Arch + niri. Ricing my desktop more than I should..." width="400">
+    <img src="assets/about-desktop-light.svg" alt="Living on Arch + niri" width="400">
   </picture>
 </div>
 
